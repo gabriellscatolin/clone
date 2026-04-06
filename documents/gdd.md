@@ -2408,7 +2408,10 @@ As sessões ocorreram sem interferência direta dos avaliadores, permitindo obse
 
 # Registro detalhado dos participantes
 
-A Tabela 1 apresenta o registro completo dos 12 playtests realizados, incluindo informações sobre o perfil dos participantes, experiência prévia com jogos, compreensão das mecânicas, progressão no jogo, dificuldades relatadas, avaliação geral e sugestões de melhoria.
+A Tabela 8 apresenta o registro completo dos 12 playtests realizados, incluindo informações sobre o perfil dos participantes, experiência prévia com jogos, compreensão das mecânicas, progressão no jogo, dificuldades relatadas, avaliação geral e sugestões de melhoria.
+
+<div align="center">
+<sub>Tabela 8 - Registros dos Playtests</sub>
 
 | Teste | Tipo | Nome | Experiência prévia com games | Conseguiu iniciar o jogo ? | Entendeu regras e mecânicas ? | Conseguiu progredir ? | Dificuldades | Nota | O que gostou | O que pode melhorar ? |
 |------|------|------|------|------|------|------|------|------|------|------|
@@ -2425,15 +2428,18 @@ A Tabela 1 apresenta o registro completo dos 12 playtests realizados, incluindo 
 | 11 | Público-alvo | Juliana Martins | Sim casual | Sim | Sim | Sim | Bugs no mapa | 8.0 | Visual | Corrigir colisão |
 | 12 | Público-alvo | Roberto Almeida | Baixa experiência | Sim | Parcialmente | Parcialmente | WASD e interações | 7.0 | Personagens | Tutorial mais claro |
 
+<sub>Fonte: Autoria Própria (2026)</sub>
+</div>
+
 Esses registros permitiram identificar padrões de comportamento e diferenças entre jogadores experientes e jogadores que representam o público-alvo.
 
-# Perfil dos participantes
+## Perfil dos participantes
 
 [FIGURA 1 — Experiência prévia com jogos digitais]
 
 O gráfico apresenta a proporção de participantes com experiência prévia em jogos. Observa-se que a maioria dos estudantes já possuía familiaridade com jogos digitais, enquanto parte dos participantes do público-alvo apresentou experiência limitada, o que influencia diretamente a facilidade de compreensão das mecânicas e controles.
 
-# Distribuição das Avaliações
+## Distribuição das Avaliações
 
 [FIGURA 2 — Distribuição das notas atribuídas pelos jogadores]
 
@@ -2451,7 +2457,7 @@ As principais dificuldades observadas foram:
 
 Apesar dessas questões, vários participantes destacaram positivamente o design visual, ambientação, cutscenes e o mini game.
 
-# Interpretação
+## Interpretação
 
 Os estudantes demonstraram maior facilidade em compreender os controles e as mecânicas básicas, porém ainda foram identificados problemas relacionados principalmente à interface e à clareza dos objetivos das missões.
 
@@ -2473,7 +2479,7 @@ Durante alguns testes foi observado que alguns jogadores **exploraram o cenário
 
 Apesar dessas dificuldades, os participantes destacaram positivamente a diversidade dos personagens, narrativa, ambientação e o mini game.
 
-# Interpretação
+## Interpretação
 
 Jogadores com menor experiência em jogos digitais apresentaram maior dificuldade em compreender os controles e as interações básicas do jogo.
 
@@ -2505,8 +2511,6 @@ Apesar dessas dificuldades, os participantes apresentaram **avaliações positiv
 
 Esses resultados indicam que o projeto possui uma base sólida, podendo ser aprimorado com melhorias voltadas à acessibilidade, clareza das mecânicas e orientação do jogador, especialmente considerando as necessidades do público-alvo mais velho.
 
-
-
 ### 5.2.2 Melhorias
 
 &emsp; Com base nos resultados obtidos durante os playtests e nas observações realizadas pela equipe ao longo do desenvolvimento, foram identificadas algumas oportunidades de melhoria relacionadas principalmente à responsividade dos controles, clareza das mecânicas e feedback fornecido ao jogador.
@@ -2517,10 +2521,10 @@ Esses resultados indicam que o projeto possui uma base sólida, podendo ser apri
 
 &emsp; A priorização das melhorias foi definida considerando principalmente o *impacto* de cada problema na experiência inicial do jogador, bem como sua influência na compreensão das mecânicas fundamentais do jogo.
 
-&emsp; A *Tabela 8* apresenta os principais problemas identificados durante os testes, bem como sua origem, prioridade de desenvolvimento e o plano de ação proposto.
+&emsp; A *Tabela 9* apresenta os principais problemas identificados durante os testes, bem como sua origem, prioridade de desenvolvimento e o plano de ação proposto.
 
 <div align="center">
-<sub>Tabela 8 - Plano de Melhorias Pós-Playtest</sub>
+<sub>Tabela 9 - Plano de Melhorias Pós-Playtest</sub>
 
 | # | Problema Identificado | Origem | Prioridade | Plano de Ação |
 |---|---|---|---|---|
